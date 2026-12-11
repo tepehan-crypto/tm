@@ -1,0 +1,6 @@
+{
+  "name": "TEPEHAN medya",
+  "description": "Tepehan tarihi yerleri, kültürel zenginlikleri, haritası, haberler, mesajlaşma, etkinlikler ve gruplar içeren sosyal medya platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

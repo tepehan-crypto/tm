@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">TEPEHAN medya</string>
+    <string name="app_tagline">Tarih, Kültür ve Topluluk Platformu</string>
+    <string name="nav_feed">Akış</string>
+    <string name="nav_map">Harita &amp; Tarih</string>
+    <string name="nav_events">Etkinlikler</string>
+    <string name="nav_groups">Gruplar</string>
+    <string name="nav_messages">Mesajlar</string>
+    <string name="sign_in_google">Google ile Giriş Yap</string>
+    <string name="sign_out">Çıkış Yap</string>
+    <string name="cd_tepehan_logo">TEPEHAN medya logosu</string>
+    <string name="cd_open_profile">Profili aç</string>
+    <string name="cd_create_post">Yeni paylaşım oluştur</string>
+</resources>
